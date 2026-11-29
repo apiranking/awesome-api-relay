@@ -1,6 +1,6 @@
 # Awesome API Relay · AI API 中转站精选 100
 
-> 最后更新：2026-11-28（每日自动更新）· 建议 Star 追踪
+> 最后更新：2026-11-29（每日自动更新）· 建议 Star 追踪
 
 **按模型比价格倍率** → [Claude 中转站](https://apiranking.github.io/relay-prices/claude/) · [Claude Code 中转站](https://apiranking.github.io/relay-prices/claude-code/) · [GPT 中转站](https://apiranking.github.io/relay-prices/gpt/) · [Gemini 中转站](https://apiranking.github.io/relay-prices/gemini/) · [Grok 中转站](https://apiranking.github.io/relay-prices/grok/) · [DeepSeek 中转站](https://apiranking.github.io/relay-prices/deepseek/)
 
@@ -12,10 +12,6 @@
 
 | 站点 | 官网 | 模型 | 价格档 | 起充 | 支付 | 开票 |
 |---|---|---|---|---|---|---|
-| [chatfire](https://apiranking.com/p/api-chatfire-cn) | `api.chatfire.cn` | Claude GPT Gemini 🎨 | 常规 | — | — | — |
-| [Rehdasu API](https://apiranking.com/p/rehdasu-cn) | `rehdasu.cn` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
-| [NaMax](https://apiranking.com/p/namax-ai) | `namax.ai` | Claude GPT Gemini | 💰 有低价档 | ¥1 | easypay / wxpay | — |
-| [GPTProto](https://apiranking.com/p/gptproto-com) | `gptproto.com` | — | — | — | — | — |
 | [换API](https://apiranking.com/p/huanapi-com) | `huanapi.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
 | [xixiapi](https://apiranking.com/p/xixiapi-cc) | `xixiapi.cc` | Claude GPT Gemini | 💰 有低价档 | ¥1 | — | — |
 | [CCTQ](https://apiranking.com/p/cctq) | `www.cctq.ai` | Claude GPT Gemini 🎨 | 常规 | ¥1 | 支付宝 | — |
@@ -112,6 +108,10 @@
 | [灵芽API](https://apiranking.com/p/lingyaai-cn) | `api.lingyaai.cn` | — | — | — | — | — |
 | [Codex For](https://apiranking.com/p/blackaicoding-com) | `blackaicoding.com` | GPT Gemini | — | ¥1 | easypay | — |
 | [100 Hub](https://apiranking.com/p/aiboys-xyz) | `sub.aiboys.xyz` | Claude GPT Gemini | 常规 | ¥10 | easypay / USDT | — |
+| [Meinianda AI](https://apiranking.com/p/meinianda-top) | `meinianda.top` | Claude GPT Gemini 🎨 | — | — | — | — |
+| [OPE AI](https://apiranking.com/p/platform-ope-ai) | `platform.ope.ai` | Claude GPT Gemini | 常规 | — | — | — |
+| [RunAPI](https://apiranking.com/p/runapi-co) | `runapi.host` | Claude GPT Gemini 🎨 | 常规 | ¥7 | 支付宝 / 信用卡 | ✓ |
+| [APIB](https://apiranking.com/p/apib-ai) | `apib.ai` | Claude GPT Gemini | 加价为主 | — | — | — |
 
 *池内共 385 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
 
