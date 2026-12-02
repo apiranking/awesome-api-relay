@@ -1,6 +1,6 @@
 # Awesome API Relay · AI API 中转站精选 100
 
-> 最后更新：2026-12-01（每日自动更新）· 建议 Star 追踪
+> 最后更新：2026-12-02（每日自动更新）· 建议 Star 追踪
 
 **按模型比价格倍率** → [Claude 中转站](https://apiranking.github.io/relay-prices/claude/) · [Claude Code 中转站](https://apiranking.github.io/relay-prices/claude-code/) · [GPT 中转站](https://apiranking.github.io/relay-prices/gpt/) · [Gemini 中转站](https://apiranking.github.io/relay-prices/gemini/) · [Grok 中转站](https://apiranking.github.io/relay-prices/grok/) · [DeepSeek 中转站](https://apiranking.github.io/relay-prices/deepseek/)
 
@@ -12,6 +12,58 @@
 
 | 站点 | 官网 | 模型 | 价格档 | 起充 | 支付 | 开票 |
 |---|---|---|---|---|---|---|
+| [AgentGate](https://apiranking.com/p/agentgate-cc) | `agentgate.cc` | Claude GPT Gemini | — | — | — | — |
+| [ai.bytonsec.com](https://apiranking.com/p/ai-bytonsec-com) | `ai.bytonsec.com` | Claude Gemini | 加价为主 | — | — | — |
+| [APINebula](https://apiranking.com/p/apinebula-com) | `apinebula.ai` | Claude GPT Gemini 🎨 | 💰 有低价档 | ¥20 | 支付宝 | ✓ |
+| [Xyusec API](https://apiranking.com/p/xyusec-com) | `xyusec.com` | Claude GPT | 💰 有低价档 | — | — | — |
+| [Apilio](https://apiranking.com/p/apilio-ai) | `apilio.ai` | Claude GPT Gemini 🎨 | 常规 | — | — | — |
+| [Kedaya AI 中转站](https://apiranking.com/p/kedaya-ai) | `kedaya.ai` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
+| [MM API](https://apiranking.com/p/slomerex-xyz) | `api.slomerex.xyz` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
+| [Lanln](https://apiranking.com/p/venlacy-com) | `ai.venlacy.com` | Claude GPT 🎨 | 加价为主 | — | — | — |
+| [飞速API](https://apiranking.com/p/flyapi-pro) | `flyapi.pro` | Claude GPT Gemini 🎨 | — | — | — | — |
+| [jojocode](https://apiranking.com/p/jojocode) | `jojocode.com` | Claude GPT | 💰 有低价档 | — | Stripe | — |
+| [APIYI](https://apiranking.com/p/apiyi-com) | `api.apiyi.com` | Claude GPT Gemini 🎨 | 加价为主 | — | — | — |
+| [柏API](https://apiranking.com/p/byeapi-top) | `byeapi.top` | Claude GPT Gemini 🎨 | 💰 有低价档 | ¥1 | 支付宝 | — |
+| [Traxnode](https://apiranking.com/p/traxnode-com) | `traxnode.com` | Claude GPT 🎨 | 💰 有低价档 | — | — | — |
+| [哩喵中转栈](https://apiranking.com/p/limiao-net) | `limiao.net` | Claude GPT Gemini | 💰 有低价档 | — | — | — |
+| [BANK OF TOKEN](https://apiranking.com/p/boft-ai) | `supply.boft.ai` | Claude GPT Gemini | 💰 有低价档 | ¥1 | easypay | — |
+| [维塔斯 AI](https://apiranking.com/p/aiwts-com) | `aiwts.com` | Claude GPT Gemini 🎨 | 常规 | ¥10 | 支付宝 / 微信 | ✓ |
+| [VideoCaptioner API](https://apiranking.com/p/videocaptioner-cn) | `videocaptioner.cn` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
+| [BootToken](https://apiranking.com/p/boottoken) | `boottoken.com` | Claude GPT Gemini | 💰 有低价档 | ¥10 | 支付宝 / 微信 | ✓ |
+| [USA-零](https://apiranking.com/p/usa0-top) | `usa0.top` | Claude GPT Gemini | 💰 有低价档 | ¥1 | easypay | — |
+| [Mirgo](https://apiranking.com/p/mirgo-top) | `mirgo.top` | Claude GPT Gemini | — | — | — | — |
+| [哈基米 API](https://apiranking.com/p/lanxiu-cc) | `lanxiu.cc` | Gemini 🎨 | 💰 有低价档 | — | — | — |
+| [烁](https://apiranking.com/p/h-e-top) | `elysiver.h-e.top` | — | — | — | — | — |
+| [ZEN-AI](https://apiranking.com/p/zen-ai-top) | `zen-ai.top` | Claude GPT Gemini | 加价为主 | — | — | — |
+| [小波 API](https://apiranking.com/p/iisbo-com) | `iai.iisbo.com` | 🎨 | — | — | — | — |
+| [HaoAI](https://apiranking.com/p/hao-ai) | `hao.ai` | Claude GPT | — | — | — | — |
+| [Hi-Code](https://apiranking.com/p/hi-code-cc) | `hi-code.cc` | Claude GPT | — | — | — | ✓ |
+| [云渡](https://apiranking.com/p/yundu-lol) | `yundu.lol` | Claude GPT Gemini | 💰 有低价档 | ¥10 | 支付宝 / easypay / wxpay | — |
+| [Hyperapi](https://apiranking.com/p/hyperapi-cc) | `hyperapi.cc` | GPT | 加价为主 | — | — | — |
+| [9527CODE](https://apiranking.com/p/9527-codes) | `9527.codes` | Claude GPT Gemini 🎨 | 加价为主 | — | — | — |
+| [IKunCode](https://apiranking.com/p/api-ikuncode-cc) | `api.ikuncode.cc` | Claude GPT Gemini | 💰 有低价档 | ¥1 | 支付宝 / 微信 | ✓ |
+| [RelayCore](https://apiranking.com/p/relaycore-cn) | `relaycore.cn` | Claude GPT Gemini | 💰 有低价档 | ¥1 | wxpay / yunmao_shop / 加密货币 | — |
+| [Z-API](https://apiranking.com/p/api-zicc-cc) | `api.zicc.cc` | Claude GPT Gemini | 💰 有低价档 | — | 支付宝 / 微信 | — |
+| [TryAllAI](https://apiranking.com/p/api-tryallai-com) | `api.tryallai.com` | Claude GPT Gemini 🎨 | 加价为主 | — | — | ✓ |
+| [Api.Airforce](https://apiranking.com/p/api-airforce) | `api.airforce` | Claude GPT Gemini | — | — | — | — |
+| [夯炸了](https://apiranking.com/p/hangzhale-com) | `hangzhale.com` | Claude GPT Gemini | 💰 有低价档 | ¥1 | 支付宝 / 微信 | — |
+| [旋转智能｜Radius to Core](https://apiranking.com/p/rtoc-cc) | `ai.rtoc.cc` | Claude GPT Gemini 🎨 | — | — | — | — |
+| [Wokey](https://apiranking.com/p/wokey-ai) | `wokey.ai` | Claude GPT Gemini | — | — | — | — |
+| [Clauddy API](https://apiranking.com/p/clauddy-com) | `clauddy.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
+| [AIPM](https://apiranking.com/p/aipm9527-online) | `emtf.aipm9527.site` | Claude GPT | — | — | — | — |
+| [555](https://apiranking.com/p/555aiapi-com) | `555aiapi.com` | Claude GPT 🎨 | — | — | — | — |
+| [chatfire](https://apiranking.com/p/api-chatfire-cn) | `api.chatfire.cn` | Claude GPT Gemini 🎨 | 常规 | — | — | — |
+| [Rehdasu API](https://apiranking.com/p/rehdasu-cn) | `rehdasu.cn` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
+| [NaMax](https://apiranking.com/p/namax-ai) | `namax.ai` | Claude GPT Gemini | 💰 有低价档 | ¥1 | easypay / wxpay | — |
+| [GPTProto](https://apiranking.com/p/gptproto-com) | `gptproto.com` | — | — | — | — | — |
+| [换API](https://apiranking.com/p/huanapi-com) | `huanapi.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
+| [xixiapi](https://apiranking.com/p/xixiapi-cc) | `xixiapi.cc` | Claude GPT Gemini | 💰 有低价档 | ¥1 | — | — |
+| [CCTQ](https://apiranking.com/p/cctq) | `www.cctq.ai` | Claude GPT Gemini 🎨 | 常规 | ¥1 | 支付宝 | — |
+| [Aitechflux API](https://apiranking.com/p/aitechflux-com) | `aitechflux.com` | Claude GPT 🎨 | 💰 有低价档 | — | — | — |
+| [Pateway](https://apiranking.com/p/pateway) | `pateway.ai` | Claude GPT | 💰 有低价档 | — | — | — |
+| [poloai](https://apiranking.com/p/poloai) | `poloai.top` | Claude Gemini | 💰 有低价档 | — | — | — |
+| [SwitchBase](https://apiranking.com/p/switchbase-vip) | `switchbase.vip` | Claude GPT Gemini 🎨 | 常规 | — | — | — |
+| [刀刀刀](https://apiranking.com/p/codexapis-com) | `codexapis.com` | Claude GPT Gemini 🎨 | — | — | Stripe / 信用卡 | — |
 | [乾行AI](https://apiranking.com/p/qianxing-pro) | `qianxing.pro` | Claude GPT Gemini 🎨 | 加价为主 | — | 支付宝 | — |
 | [New API](https://apiranking.com/p/meow61-my) | `meow61.my` | Claude | — | — | — | — |
 | [boxying](https://apiranking.com/p/boxying) | `boxying.com` | Claude GPT 🎨 | 💰 有低价档 | ¥1 | 支付宝 / 微信 | ✓ |
@@ -25,6 +77,7 @@
 | [MagicAI](https://apiranking.com/p/sky1818-com) | `jayce.sky1818.com` | Claude GPT | 💰 有低价档 | ¥0.01 | easypay | — |
 | [NowCoding - 即刻编码](https://apiranking.com/p/nowcoding-ai) | `nowcoding.ai` | Claude GPT | — | — | — | — |
 | [Yunbay](https://apiranking.com/p/yunbay-xyz) | `yunbay.xyz` | Claude GPT Gemini | 💰 有低价档 | ¥1 | — | — |
+| [DX API](https://apiranking.com/p/api-dxlingxiapi-top) | `api.dxlingxiapi.top` | Claude GPT Gemini 🎨 | — | — | — | — |
 | [ZhenZhen AI](https://apiranking.com/p/seedance-nz) | `seedance.nz` | — | — | — | — | — |
 | [Blank API](https://apiranking.com/p/blankapi-com) | `blankapi.com` | Claude GPT 🎨 | — | — | — | — |
 | [阶跃星球AI](https://apiranking.com/p/chenhijsdjklasdjkapsojdoa-asia) | `chenhijsdjklasdjkapsojdoa.asia` | Claude GPT | 💰 有低价档 | ¥1 | easypay | — |
@@ -39,9 +92,11 @@
 | [TokOne](https://apiranking.com/p/tokone-ai) | `tokone.ai` | Claude GPT Gemini | 💰 有低价档 | — | — | — |
 | [97api](https://apiranking.com/p/97api-com) | `97api.com` | GPT 🎨 | 💰 有低价档 | — | — | — |
 | [CallAI中转](https://apiranking.com/p/callai-one) | `sub.callai.one` | Claude GPT | 💰 有低价档 | — | — | — |
+| [AI百宝箱](https://apiranking.com/p/ai-xingchikaquan-work) | `ai.xingchikaquan.work` | Claude Gemini | — | — | — | — |
 | [小红马AIGS](https://apiranking.com/p/aigs-cc) | `aigs.cc` | Claude GPT Gemini 🎨 | — | — | — | — |
 | [DGB 公益站](https://apiranking.com/p/dgbmc-top) | `freeapi.dgbmc.top` | — | — | — | — | — |
 | [通API](https://apiranking.com/p/tongapi-com) | `tongapi.com` | Claude GPT Gemini | 常规 | — | — | — |
+| [幻龙科技API](https://apiranking.com/p/huanlong-dpdns-org) | `huanlong.dpdns.org` | GPT | 常规 | — | — | — |
 | [柴犬Claude&Codex](https://apiranking.com/p/wucur-com) | `wucur.com` | 🎨 | — | — | — | — |
 | [星空API](https://apiranking.com/p/inxk-com) | `inxk.com` | — | — | — | — | — |
 | [A6API](https://apiranking.com/p/a6api) | `a6api.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
@@ -57,63 +112,8 @@
 | [API VibeCoding](https://apiranking.com/p/apiclaude-cc) | `apiclaude.cc` | Claude GPT Gemini | 💰 有低价档 | ¥1 | easypay | — |
 | [Uiuihao API](https://apiranking.com/p/api-uiuihao-com) | `api.uiuihao.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
 | [api.68886868.xyz](https://apiranking.com/p/api-68886868-xyz) | `api.68886868.xyz` | Claude GPT Gemini | 常规 | — | — | — |
-| [SU8 Codes](https://apiranking.com/p/su8-codes) | `su8.codes` | Claude GPT | — | — | — | — |
-| [Neco Api](https://apiranking.com/p/api-sbbbbbbbbb-xyz) | `api.sbbbbbbbbb.xyz` | Claude GPT 🎨 | 加价为主 | — | — | — |
-| [VBCode.io](https://apiranking.com/p/vbcode-io) | `vbcode.io` | Claude GPT Gemini 🎨 | 加价为主 | — | — | — |
-| [27API](https://apiranking.com/p/27api-com) | `27api.com` | Gemini | — | ¥1 | — | — |
-| [kksj](https://apiranking.com/p/cnapi-kksj-org) | `cnapi.kksj.org` | Claude GPT Gemini 🎨 | 常规 | — | — | — |
-| [xinsuanai](https://apiranking.com/p/xinsuanai) | `xinsuanai.com` | Claude GPT Gemini | 加价为主 | — | 微信 | — |
-| [MorphAPI](https://apiranking.com/p/aidjapi-top) | `aidjapi.top` | Claude GPT Gemini | — | ¥1 | easypay / 支付宝 | — |
-| [MoleAPI](https://apiranking.com/p/moleapi-com) | `home.moleapi.com` | Claude GPT Gemini 🎨 | 加价为主 | $1（实付¥6.8） | 支付宝 / 微信 / 加密支付 / 全球支付 | ✓ |
-| [白鸟](https://apiranking.com/p/bnwu-top) | `bnwu.top` | Claude GPT Gemini | 💰 有低价档 | — | — | — |
-| [XINGYI API](https://apiranking.com/p/xingyi888-com) | `xingyi888.com` | Claude GPT Gemini | 💰 有低价档 | — | — | — |
-| [宅恋](https://apiranking.com/p/az-zlapi-vip) | `az.zlapi.vip` | Claude GPT Gemini | 💰 有低价档 | — | — | — |
-| [Nova AI](https://apiranking.com/p/novai-su) | `2api.novai.su` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
-| [147 AI](https://apiranking.com/p/147ai-com) | `147ai.com` | Claude GPT Gemini 🎨 | 加价为主 | — | — | — |
-| [KuaiAPI](https://apiranking.com/p/kuaiapi-net) | `kuaiapi.net` | Claude GPT | 💰 有低价档 | — | — | — |
-| [aixj](https://apiranking.com/p/aixj-vip) | `aixj.vip` | Claude GPT | 常规 | ¥1 | — | — |
-| [DIT.ai](https://apiranking.com/p/dit-ai) | `dit.ai` | Gemini | 加价为主 | — | — | — |
-| [MWAPI](https://apiranking.com/p/mwapi-dev) | `api.mwapi.dev` | Claude | — | — | — | — |
-| [fluapi](https://apiranking.com/p/fluapi) | `fluapi.com` | Claude GPT | 加价为主 | — | — | — |
-| [Kun-Api](https://apiranking.com/p/kunkun666-com) | `kunkun666.com` | Claude GPT | 💰 有低价档 | ¥1 | 支付宝 | — |
-| [BMCCA](https://apiranking.com/p/cca-maya-today) | `cca.maya.today` | Claude GPT | 💰 有低价档 | ¥1 | 支付宝 / 微信 | — |
-| [OpenModel](https://apiranking.com/p/openmodel-ai) | `openmodel.ai` | Claude | — | — | — | — |
-| [ClaudeCN](https://apiranking.com/p/claudecn-top) | `claudecn.top` | Claude GPT Gemini | 常规 | — | — | — |
-| [Crazyrouter](https://apiranking.com/p/crazyrouter-com) | `crazyrouter.com` | Claude GPT Gemini 🎨 | 加价为主 | — | — | — |
-| [卡皮巴拉API](https://apiranking.com/p/kapibala-asia) | `kapibala.asia` | Claude GPT 🎨 | 💰 有低价档 | ¥3 | 支付宝 | ✓ |
-| [AI Prime Tech](https://apiranking.com/p/aiprimetech-io) | `aiprimetech.io` | Claude GPT | 💰 有低价档 | ¥1 | Stripe / enot | — |
-| [Codeagent API](https://apiranking.com/p/codeagent-cloud) | `codeagent.cloud` | Claude GPT 🎨 | 常规 | — | — | — |
-| [SuperCodes](https://apiranking.com/p/supercodes-vip) | `supercodes.vip` | Claude GPT 🎨 | 💰 有低价档 | — | — | — |
-| [hiapi](https://apiranking.com/p/hiapi-ai) | `hiapi.ai` | Claude GPT 🎨 | — | — | — | — |
-| [睿库API](https://apiranking.com/p/rkapi-com) | `rkapi.com` | GPT Gemini 🎨 | 加价为主 | — | — | — |
-| [corealgos](https://apiranking.com/p/corealgos) | `corealgos.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | ¥1 | 微信 | — |
-| [AutoRouter](https://apiranking.com/p/autorouter-top) | `autorouter.top` | Claude GPT Gemini 🎨 | — | — | — | — |
-| [Claude API](https://apiranking.com/p/claude-api-org) | `claude-api.org` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | easypay / nowpayments | — |
-| [H API](https://apiranking.com/p/h-api) | `hapiopen.cc` | Claude GPT Gemini 🎨 | 💰 有低价档 | ¥1 | 支付宝 | ✓ |
-| [小流云](https://apiranking.com/p/ai-xlyun-pro) | `ai.xlyun.pro` | Claude GPT Gemini | 加价为主 | — | — | ✓ |
-| [YM2API 0号机](https://apiranking.com/p/chybenzun-top) | `yyds.chybenzun.top` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
-| [OpenLux](https://apiranking.com/p/openlux-ai) | `openlux.ai` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
-| [闪电API](https://apiranking.com/p/ai-flashapi-top) | `ai.flashapi.top` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
-| [RayinAPI](https://apiranking.com/p/rayinai-com) | `rayinai.com` | Claude GPT Gemini | 💰 有低价档 | ¥10 | easypay / 支付宝 / Stripe / wxpay | — |
-| [luccc](https://apiranking.com/p/api-luccc-uk) | `api.luccc.uk` | GPT | 💰 有低价档 | — | — | — |
-| [TinyGate](https://apiranking.com/p/tinygate-top) | `tinygate.top` | GPT | — | — | — | — |
-| [星链 AI](https://apiranking.com/p/aixlau-me) | `aixlau.me` | Claude GPT | 💰 有低价档 | ¥10 | haozpay / nineplus / 支付宝 | — |
-| [灵芽API](https://apiranking.com/p/lingyaai-cn) | `api.lingyaai.cn` | — | — | — | — | — |
-| [Codex For](https://apiranking.com/p/blackaicoding-com) | `blackaicoding.com` | GPT Gemini | — | ¥1 | easypay | — |
-| [100 Hub](https://apiranking.com/p/aiboys-xyz) | `sub.aiboys.xyz` | Claude GPT Gemini | 常规 | ¥10 | easypay / USDT | — |
-| [Meinianda AI](https://apiranking.com/p/meinianda-top) | `meinianda.top` | Claude GPT Gemini 🎨 | — | — | — | — |
-| [OPE AI](https://apiranking.com/p/platform-ope-ai) | `platform.ope.ai` | Claude GPT Gemini | 常规 | — | — | — |
-| [RunAPI](https://apiranking.com/p/runapi-co) | `runapi.host` | Claude GPT Gemini 🎨 | 常规 | ¥7 | 支付宝 / 信用卡 | ✓ |
-| [APIB](https://apiranking.com/p/apib-ai) | `apib.ai` | Claude GPT Gemini | 加价为主 | — | — | — |
-| [UNIKEY](https://apiranking.com/p/getunikey-ai) | `getunikey.ai` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
-| [火之高兴API](https://apiranking.com/p/arthasmenethil-vip) | `arthasmenethil.vip` | GPT | 💰 有低价档 | — | — | — |
-| [V-API](https://apiranking.com/p/vveai-com) | `api.vveai.com` | Claude GPT Gemini | — | — | — | — |
-| [OrcaRouter](https://apiranking.com/p/orcarouter-ai) | `orcarouter.ai` | Gemini | — | — | — | — |
-| [yier](https://apiranking.com/p/lukyface-com) | `api.lukyface.com` | Claude GPT 🎨 | — | — | — | — |
-| [geekai](https://apiranking.com/p/geekai) | `geekai.co` | Claude Gemini | 💰 有低价档 | — | — | — |
-| [Taomu](https://apiranking.com/p/taomu-xyz) | `taomu.xyz` | Claude GPT Gemini | 💰 有低价档 | ¥1 | 支付宝 / wxpay | — |
 
-*池内共 386 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
+*池内共 427 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
 
 ## 怎么用这张表
 
