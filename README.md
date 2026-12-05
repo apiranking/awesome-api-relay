@@ -1,6 +1,6 @@
 # Awesome API Relay · AI API 中转站精选 100
 
-> 最后更新：2026-12-04（每日自动更新）· 建议 Star 追踪
+> 最后更新：2026-12-05（每日自动更新）· 建议 Star 追踪
 
 **按模型比价格倍率** → [Claude 中转站](https://apiranking.github.io/relay-prices/claude/) · [Claude Code 中转站](https://apiranking.github.io/relay-prices/claude-code/) · [GPT 中转站](https://apiranking.github.io/relay-prices/gpt/) · [Gemini 中转站](https://apiranking.github.io/relay-prices/gemini/) · [Grok 中转站](https://apiranking.github.io/relay-prices/grok/) · [DeepSeek 中转站](https://apiranking.github.io/relay-prices/deepseek/)
 
@@ -12,8 +12,6 @@
 
 | 站点 | 官网 | 模型 | 价格档 | 起充 | 支付 | 开票 |
 |---|---|---|---|---|---|---|
-| [云影 API](https://apiranking.com/p/yyapi-cloud) | `yyapi.cloud` | Claude GPT Gemini 🎨 | 💰 有低价档 | ¥1 | 支付宝 / 微信 | — |
-| [xeduapi](https://apiranking.com/p/xeduapi-com) | `xeduapi.com` | GPT | 常规 | — | — | — |
 | [即刻Router API](https://apiranking.com/p/api-routellm-cn) | `api.routellm.cn` | Claude GPT Gemini 🎨 | 常规 | — | — | — |
 | [MHOO API](https://apiranking.com/p/api-mhoo-cc) | `api.mhoo.cc` | 🎨 | — | — | — | — |
 | [Luxery API](https://apiranking.com/p/luxery-api) | `luxerycaseglobal.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | 支付宝 / 微信 | ✓ |
@@ -112,8 +110,10 @@
 | [97api](https://apiranking.com/p/97api-com) | `97api.com` | GPT 🎨 | 💰 有低价档 | — | — | — |
 | [CallAI中转](https://apiranking.com/p/callai-one) | `sub.callai.one` | Claude GPT | 💰 有低价档 | — | — | — |
 | [AI百宝箱](https://apiranking.com/p/ai-xingchikaquan-work) | `ai.xingchikaquan.work` | Claude Gemini | — | — | — | — |
+| [小红马AIGS](https://apiranking.com/p/aigs-cc) | `aigs.cc` | Claude GPT Gemini 🎨 | — | — | — | — |
+| [DGB 公益站](https://apiranking.com/p/dgbmc-top) | `freeapi.dgbmc.top` | — | — | — | — | — |
 
-*池内共 450 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
+*池内共 452 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
 
 ## 怎么用这张表
 
