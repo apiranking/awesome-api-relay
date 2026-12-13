@@ -1,6 +1,6 @@
 # Awesome API Relay · AI API 中转站精选 100
 
-> 最后更新：2026-12-12（每日自动更新）· 建议 Star 追踪
+> 最后更新：2026-12-13（每日自动更新）· 建议 Star 追踪
 
 **按模型比价格倍率** → [Claude 中转站](https://apiranking.github.io/relay-prices/claude/) · [Claude Code 中转站](https://apiranking.github.io/relay-prices/claude-code/) · [GPT 中转站](https://apiranking.github.io/relay-prices/gpt/) · [Gemini 中转站](https://apiranking.github.io/relay-prices/gemini/) · [Grok 中转站](https://apiranking.github.io/relay-prices/grok/) · [DeepSeek 中转站](https://apiranking.github.io/relay-prices/deepseek/)
 
@@ -12,10 +12,6 @@
 
 | 站点 | 官网 | 模型 | 价格档 | 起充 | 支付 | 开票 |
 |---|---|---|---|---|---|---|
-| [IKunCode](https://apiranking.com/p/api-ikuncode-cc) | `api.ikuncode.cc` | Claude GPT Gemini | 💰 有低价档 | ¥1 | 支付宝 / 微信 | ✓ |
-| [RelayCore](https://apiranking.com/p/relaycore-cn) | `relaycore.cn` | Claude GPT Gemini | 💰 有低价档 | ¥1 | wxpay / yunmao_shop / 加密货币 | — |
-| [Z-API](https://apiranking.com/p/api-zicc-cc) | `api.zicc.cc` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | 支付宝 / 微信 | — |
-| [TryAllAI](https://apiranking.com/p/api-tryallai-com) | `api.tryallai.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | ✓ |
 | [Api.Airforce](https://apiranking.com/p/api-airforce) | `api.airforce` | Claude GPT Gemini | — | — | — | — |
 | [夯炸了](https://apiranking.com/p/hangzhale-com) | `hangzhale.com` | Claude GPT Gemini | 💰 有低价档 | ¥1 | 支付宝 / 微信 | — |
 | [旋转智能｜Radius to Core](https://apiranking.com/p/rtoc-cc) | `ai.rtoc.cc` | Claude GPT Gemini 🎨 | — | — | — | — |
@@ -112,6 +108,10 @@
 | [AI Prime Tech](https://apiranking.com/p/aiprimetech-io) | `aiprimetech.io` | Claude GPT | 💰 有低价档 | ¥1 | Stripe / enot | — |
 | [Codeagent API](https://apiranking.com/p/codeagent-cloud) | `codeagent.cloud` | Claude GPT 🎨 | 常规 | — | — | — |
 | [SuperCodes](https://apiranking.com/p/supercodes-vip) | `supercodes.vip` | Claude GPT 🎨 | 💰 有低价档 | — | — | — |
+| [hiapi](https://apiranking.com/p/hiapi-ai) | `hiapi.ai` | Claude GPT 🎨 | — | — | — | — |
+| [睿库API](https://apiranking.com/p/rkapi-com) | `rkapi.com` | GPT Gemini 🎨 | 加价为主 | — | — | — |
+| [Vidr](https://apiranking.com/p/vidr-si) | `vidr.si` | Claude GPT Gemini | — | — | — | — |
+| [风乾API](https://apiranking.com/p/api-200395-xyz) | `api.200395.xyz` | Claude GPT 🎨 | — | — | — | — |
 
 *池内共 435 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
 
