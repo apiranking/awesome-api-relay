@@ -1,6 +1,6 @@
 # Awesome API Relay · AI API 中转站精选 100
 
-> 最后更新：2026-12-17（每日自动更新）· 建议 Star 追踪
+> 最后更新：2026-12-18（每日自动更新）· 建议 Star 追踪
 
 **按模型比价格倍率** → [Claude 中转站](https://apiranking.github.io/relay-prices/claude/) · [Claude Code 中转站](https://apiranking.github.io/relay-prices/claude-code/) · [GPT 中转站](https://apiranking.github.io/relay-prices/gpt/) · [Gemini 中转站](https://apiranking.github.io/relay-prices/gemini/) · [Grok 中转站](https://apiranking.github.io/relay-prices/grok/) · [DeepSeek 中转站](https://apiranking.github.io/relay-prices/deepseek/)
 
@@ -12,7 +12,6 @@
 
 | 站点 | 官网 | 模型 | 价格档 | 起充 | 支付 | 开票 |
 |---|---|---|---|---|---|---|
-| [boxying](https://apiranking.com/p/boxying) | `boxying.com` | Claude GPT 🎨 | 💰 有低价档 | ¥1 | 支付宝 / 微信 | ✓ |
 | [OpenOx](https://apiranking.com/p/openox) | `openox.tech` | Claude GPT Gemini 🎨 | 💰 有低价档 | ¥1 | 支付宝 | ✓ |
 | [V-API](https://apiranking.com/p/v-api-de5-net) | `v-api.de5.net` | GPT 🎨 | — | — | — | — |
 | [KiosAPI](https://apiranking.com/p/kiosapi-com) | `kiosapi.com` | Claude GPT Gemini | — | — | — | — |
@@ -86,6 +85,7 @@
 | [瀛光 AI](https://apiranking.com/p/ai-yzy15-dpdns-org) | `ai.yzy15.dpdns.org` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
 | [卡皮巴拉API](https://apiranking.com/p/kapibala-asia) | `kapibala.asia` | Claude GPT 🎨 | 💰 有低价档 | ¥3 | 支付宝 | ✓ |
 | [AI Prime Tech](https://apiranking.com/p/aiprimetech-io) | `aiprimetech.io` | Claude GPT | 💰 有低价档 | ¥1 | Stripe / enot | — |
+| [Codeagent API](https://apiranking.com/p/codeagent-cloud) | `codeagent.cloud` | Claude GPT 🎨 | 常规 | — | — | — |
 | [SuperCodes](https://apiranking.com/p/supercodes-vip) | `supercodes.vip` | Claude GPT 🎨 | 💰 有低价档 | — | — | — |
 | [hiapi](https://apiranking.com/p/hiapi-ai) | `hiapi.ai` | Claude GPT 🎨 | — | — | — | — |
 | [睿库API](https://apiranking.com/p/rkapi-com) | `rkapi.com` | GPT Gemini 🎨 | 加价为主 | — | — | — |
@@ -113,7 +113,7 @@
 | [Meinianda AI](https://apiranking.com/p/meinianda-top) | `meinianda.top` | Claude GPT Gemini 🎨 | — | — | — | — |
 | [SKY小站 · AI API 中转站](https://apiranking.com/p/api-skyapi-asia) | `api.skyapi.asia` | 🎨 | — | — | — | — |
 
-*池内共 433 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
+*池内共 435 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
 
 ## 怎么用这张表
 
