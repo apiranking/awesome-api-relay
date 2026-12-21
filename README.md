@@ -1,6 +1,6 @@
 # Awesome API Relay · AI API 中转站精选 100
 
-> 最后更新：2026-12-20（每日自动更新）· 建议 Star 追踪
+> 最后更新：2026-12-21（每日自动更新）· 建议 Star 追踪
 
 **按模型比价格倍率** → [Claude 中转站](https://apiranking.github.io/relay-prices/claude/) · [Claude Code 中转站](https://apiranking.github.io/relay-prices/claude-code/) · [GPT 中转站](https://apiranking.github.io/relay-prices/gpt/) · [Gemini 中转站](https://apiranking.github.io/relay-prices/gemini/) · [Grok 中转站](https://apiranking.github.io/relay-prices/grok/) · [DeepSeek 中转站](https://apiranking.github.io/relay-prices/deepseek/)
 
@@ -12,11 +12,6 @@
 
 | 站点 | 官网 | 模型 | 价格档 | 起充 | 支付 | 开票 |
 |---|---|---|---|---|---|---|
-| [Lanln](https://apiranking.com/p/venlacy-com) | `ai.venlacy.com` | Claude GPT 🎨 | 加价为主 | — | — | — |
-| [飞速API](https://apiranking.com/p/flyapi-pro) | `flyapi.pro` | Claude GPT Gemini 🎨 | — | — | — | — |
-| [jojocode](https://apiranking.com/p/jojocode) | `jojocode.com` | Claude GPT | 💰 有低价档 | — | Stripe | — |
-| [APIYI](https://apiranking.com/p/apiyi-com) | `api.apiyi.com` | Claude GPT Gemini 🎨 | 加价为主 | — | — | — |
-| [赏心 API](https://apiranking.com/p/savorheart-com) | `savorheart.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
 | [柏API](https://apiranking.com/p/byeapi-top) | `byeapi.top` | Claude GPT Gemini 🎨 | 💰 有低价档 | ¥1 | 支付宝 | — |
 | [Traxnode](https://apiranking.com/p/traxnode-com) | `traxnode.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
 | [哩喵中转栈](https://apiranking.com/p/limiao-net) | `limiao.net` | Claude GPT Gemini | 💰 有低价档 | — | — | — |
@@ -112,8 +107,13 @@
 | [CoreCode](https://apiranking.com/p/corecode-live) | `corecode.live` | Claude GPT 🎨 | — | ¥10 | 支付宝 / 微信 / 信用卡 / USDT | ✓ |
 | [OminiGate](https://apiranking.com/p/ominigate-ai) | `ominigate.ai` | Claude GPT Gemini | — | — | — | — |
 | [汪汪の中转站](https://apiranking.com/p/qianweikeji-fun) | `qianweikeji.fun` | Claude GPT | 加价为主 | — | — | — |
+| [创想AI](https://apiranking.com/p/api-chuangxiangai-asia) | `api.chuangxiangai.asia` | GPT 🎨 | 常规 | — | — | — |
+| [API VibeCoding](https://apiranking.com/p/apiclaude-cc) | `apiclaude.cc` | Claude GPT Gemini 🎨 | 💰 有低价档 | ¥1 | easypay | — |
+| [TVTAPI](https://apiranking.com/p/tvtapi-com) | `tvtapi.com` | Claude GPT Gemini | 💰 有低价档 | — | — | — |
+| [Uiuihao API](https://apiranking.com/p/api-uiuihao-com) | `api.uiuihao.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
+| [观天](https://apiranking.com/p/guantian-vip) | `guantian.vip` | Claude GPT Gemini | 💰 有低价档 | — | — | — |
 
-*池内共 479 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
+*池内共 478 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
 
 ## 怎么用这张表
 
