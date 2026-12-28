@@ -1,6 +1,6 @@
 # Awesome API Relay · AI API 中转站精选 100
 
-> 最后更新：2026-12-27（每日自动更新）· 建议 Star 追踪
+> 最后更新：2026-12-28（每日自动更新）· 建议 Star 追踪
 
 **按模型比价格倍率** → [Claude 中转站](https://apiranking.github.io/relay-prices/claude/) · [Claude Code 中转站](https://apiranking.github.io/relay-prices/claude-code/) · [GPT 中转站](https://apiranking.github.io/relay-prices/gpt/) · [Gemini 中转站](https://apiranking.github.io/relay-prices/gemini/) · [Grok 中转站](https://apiranking.github.io/relay-prices/grok/) · [DeepSeek 中转站](https://apiranking.github.io/relay-prices/deepseek/)
 
@@ -12,13 +12,6 @@
 
 | 站点 | 官网 | 模型 | 价格档 | 起充 | 支付 | 开票 |
 |---|---|---|---|---|---|---|
-| [Clauddy API](https://apiranking.com/p/clauddy-com) | `clauddy.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
-| [AIPM](https://apiranking.com/p/aipm9527-online) | `emtf.aipm9527.site` | Claude GPT | — | — | — | — |
-| [555](https://apiranking.com/p/555aiapi-com) | `555aiapi.com` | Claude GPT 🎨 | — | — | — | — |
-| [chatfire](https://apiranking.com/p/api-chatfire-cn) | `api.chatfire.cn` | Claude GPT Gemini 🎨 | 常规 | — | — | — |
-| [Tokenaas](https://apiranking.com/p/tokenaas-ai) | `tokenaas.ai` | Claude GPT Gemini | 常规 | — | — | — |
-| [Rehdasu API](https://apiranking.com/p/rehdasu-cn) | `rehdasu.cn` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
-| [独奏API](https://apiranking.com/p/so1oist-link) | `so1oist.link` | Claude GPT | — | — | — | — |
 | [NaMax](https://apiranking.com/p/namax-ai) | `namax.ai` | Claude GPT Gemini | 💰 有低价档 | ¥1 | easypay / wxpay | — |
 | [GPTProto](https://apiranking.com/p/gptproto-com) | `gptproto.com` | — | — | — | — | — |
 | [CongratuFuckinglations AI](https://apiranking.com/p/api-comum-top) | `api.comum.top` | Claude GPT Gemini | — | — | — | — |
@@ -68,7 +61,6 @@
 | [反正稳AI](https://apiranking.com/p/fzw-ai) | `fzw.ai` | Claude GPT | — | — | — | — |
 | [APIDDD](https://apiranking.com/p/apiddd-com) | `apiddd.com` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
 | [API SPACE](https://apiranking.com/p/apispace-top) | `apispace.top` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
-| [星空API](https://apiranking.com/p/inxk-com) | `inxk.com` | — | — | — | — | — |
 | [CC API](https://apiranking.com/p/chu-api-top) | `chu-api.top` | Claude GPT Gemini | — | — | — | — |
 | [YQI AI · 元启](https://apiranking.com/p/api-yqiai-ai) | `api.yqiai.ai` | Claude GPT Gemini | — | — | — | — |
 | [Vilao AI](https://apiranking.com/p/vilao-ai) | `vilao.ai` | Claude | — | — | — | — |
@@ -109,11 +101,19 @@
 | [Kun-Api](https://apiranking.com/p/kunkun666-com) | `kunkun666.com` | Claude GPT | 💰 有低价档 | ¥1 | 支付宝 | — |
 | [BMCCA](https://apiranking.com/p/cca-maya-today) | `cca.maya.today` | Claude GPT Gemini | 💰 有低价档 | ¥1 | 支付宝 / 微信 | — |
 | [OpenModel](https://apiranking.com/p/openmodel-ai) | `openmodel.ai` | Claude | — | — | — | — |
-| [罗非鱼 API](https://apiranking.com/p/lfyapi-cn) | `lfyapi.cn` | Claude GPT Gemini | — | — | — | — |
 | [ClaudeCN](https://apiranking.com/p/claudecn-top) | `claudecn.top` | Claude GPT Gemini | 常规 | — | — | — |
 | [Crazyrouter](https://apiranking.com/p/crazyrouter-com) | `crazyrouter.com` | Claude GPT Gemini 🎨 | 加价为主 | — | — | — |
+| [瀛光 AI](https://apiranking.com/p/ai-yzy15-dpdns-org) | `ai.yzy15.dpdns.org` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
+| [卡皮巴拉API](https://apiranking.com/p/kapibala-asia) | `kapibala.asia` | Claude GPT 🎨 | 💰 有低价档 | ¥3 | 支付宝 | ✓ |
+| [AI Prime Tech](https://apiranking.com/p/aiprimetech-io) | `aiprimetech.io` | Claude GPT | 💰 有低价档 | ¥1 | Stripe / enot | — |
+| [Codeagent API](https://apiranking.com/p/codeagent-cloud) | `codeagent.cloud` | Claude GPT 🎨 | 常规 | — | — | — |
+| [SuperCodes](https://apiranking.com/p/supercodes-vip) | `supercodes.vip` | Claude GPT 🎨 | 💰 有低价档 | — | — | — |
+| [hiapi](https://apiranking.com/p/hiapi-ai) | `hiapi.ai` | Claude GPT 🎨 | — | — | — | — |
+| [睿库API](https://apiranking.com/p/rkapi-com) | `rkapi.com` | GPT Gemini 🎨 | 加价为主 | — | — | — |
+| [Vidr](https://apiranking.com/p/vidr-si) | `vidr.si` | Claude GPT Gemini | — | — | — | — |
+| [风乾API](https://apiranking.com/p/api-200395-xyz) | `api.200395.xyz` | Claude GPT 🎨 | — | — | — | — |
 
-*池内共 477 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
+*池内共 474 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
 
 ## 怎么用这张表
 
