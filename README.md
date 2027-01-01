@@ -1,6 +1,6 @@
 # Awesome API Relay · AI API 中转站精选 100
 
-> 最后更新：2026-12-31（每日自动更新）· 建议 Star 追踪
+> 最后更新：2027-01-01（每日自动更新）· 建议 Star 追踪
 
 **按模型比价格倍率** → [Claude 中转站](https://apiranking.github.io/relay-prices/claude/) · [Claude Code 中转站](https://apiranking.github.io/relay-prices/claude-code/) · [GPT 中转站](https://apiranking.github.io/relay-prices/gpt/) · [Gemini 中转站](https://apiranking.github.io/relay-prices/gemini/) · [Grok 中转站](https://apiranking.github.io/relay-prices/grok/) · [DeepSeek 中转站](https://apiranking.github.io/relay-prices/deepseek/)
 
@@ -12,10 +12,6 @@
 
 | 站点 | 官网 | 模型 | 价格档 | 起充 | 支付 | 开票 |
 |---|---|---|---|---|---|---|
-| [BANK OF TOKEN](https://apiranking.com/p/boft-ai) | `supply.boft.ai` | Claude GPT Gemini | 💰 有低价档 | ¥1 | easypay | — |
-| [维塔斯 AI](https://apiranking.com/p/aiwts-com) | `dmapi.ai` | Claude GPT Gemini 🎨 | 常规 | ¥10 | 支付宝 / 微信 | ✓ |
-| [VideoCaptioner API](https://apiranking.com/p/videocaptioner-cn) | `videocaptioner.cn` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
-| [BootToken](https://apiranking.com/p/boottoken) | `boottoken.com` | Claude GPT Gemini | 💰 有低价档 | ¥10 | 支付宝 / 微信 | ✓ |
 | [USA-零](https://apiranking.com/p/usa0-top) | `usa0.top` | Claude GPT Gemini | 💰 有低价档 | ¥1 | easypay | — |
 | [Mirgo](https://apiranking.com/p/mirgo-top) | `mirgo.top` | Claude GPT Gemini | — | — | — | — |
 | [哈基米 API](https://apiranking.com/p/lanxiu-cc) | `lanxiu.cc` | Gemini 🎨 | 💰 有低价档 | — | — | — |
@@ -112,6 +108,10 @@
 | [观天](https://apiranking.com/p/guantian-vip) | `guantian.vip` | Claude GPT Gemini | 💰 有低价档 | — | — | — |
 | [悦语YueYu](https://apiranking.com/p/api-yueyu-blog) | `api.yueyu.blog` | Claude GPT Gemini 🎨 | — | — | — | — |
 | [api.68886868.xyz](https://apiranking.com/p/api-68886868-xyz) | `api.68886868.xyz` | Claude GPT Gemini | 常规 | — | — | — |
+| [Neco Api](https://apiranking.com/p/api-sbbbbbbbbb-xyz) | `api.sbbbbbbbbb.xyz` | Claude GPT Gemini 🎨 | 加价为主 | — | — | — |
+| [VBCode.io](https://apiranking.com/p/vbcode-io) | `vbcode.io` | Claude GPT Gemini 🎨 | 💰 有低价档 | — | — | — |
+| [27API](https://apiranking.com/p/27api-com) | `27api.com` | Gemini | — | ¥1 | — | — |
+| [kksj](https://apiranking.com/p/cnapi-kksj-org) | `cnapi.kksj.org` | Claude GPT Gemini 🎨 | 常规 | — | — | — |
 
 *池内共 510 家有公开价格数据的站点参与轮换 · 每日更换 4 家*
 
